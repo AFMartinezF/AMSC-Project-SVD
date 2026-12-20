@@ -3,7 +3,13 @@
 Final Project for Advanced Methods for Scientific Computing course of the Master on High Performance Computing at Politecnico di Milano. Which consists on a parallel C++ implementation of Singular Value Decomposition (SVD) for images.
 
 ## Build
-
+To compile and run the project, you need to have CMake installed. Then, you can follow these commands:
+```bash
+mkdir build && cd build
+cmake ..
+make
+./svd
+```
 
 ## Structure
 The project is structured as follows:
